@@ -1,0 +1,14 @@
+videoexploder - a project of internetexploder.net
+Licensed under the WTFPL.
+
+videoexploder is the Flash video player intended for use on internetexploder.
+Most of the ActionScript in the player used for functionality is included in
+external ActionScript files referenced in the FLA itself, to allow for easier
+viewing of the code itself. All assets used in the player are in the FLA file.
+videoexploder supports Flash Player 8 and newer.
+
+BUILDING
+Built using Adobe Flash CS3, targeting Flash Player 8. Simply publish the
+"videoexploder.fla" file in Flash. Any version CS6 or older should work
+correctly, versions newer than CS6 may not work as ActionScript 2 support was
+removed in newer versions.
